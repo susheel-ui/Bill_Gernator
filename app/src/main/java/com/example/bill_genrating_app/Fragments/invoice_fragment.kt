@@ -144,10 +144,10 @@ class InvoiceFragment : Fragment() {
     private fun setMetrics(data: Metrices) {
         val rupee = "₹"
         binding.incomeAmount.text = rupee.plus(data.todayTotalIncome.toString())
-        binding.pendingCount.text = data.pendingOrdersCount.toString()
-        binding.invoiceCount.text = data.totalInvoicesCount.toString()
-        binding.lowStockCount.text = data.lowStocksCount.toString()
-        binding.inventoryCount.text = data.totalInventoriesCount.toString()
+//        binding.pendingCount.text = data.pendingOrdersCount.toString()
+//        binding.invoiceCount.text = data.totalInvoicesCount.toString()
+//        binding.lowStockCount.text = data.lowStocksCount.toString()
+//        binding.inventoryCount.text = data.totalInventoriesCount.toString()
         binding.increamentPercentage.text = data.incomeIncrementPercentage.toString().plus("%")
     }
 

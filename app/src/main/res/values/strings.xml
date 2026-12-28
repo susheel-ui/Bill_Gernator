@@ -43,5 +43,8 @@
     <string name="client_name">Client Name</string>
     <string name="client_infomation">Client Infomation</string>
     <string name="logout">Logout</string>
+    <string name="lowStocks">Low Stocks\n</string>
+    <string name="Pending">pending</string>
+    <string name="Pendings">pendings</string>
 
 </resources>

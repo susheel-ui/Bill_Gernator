@@ -118,267 +118,357 @@
 
             </androidx.cardview.widget.CardView>
 
-            <GridLayout
+<!--            <GridLayout-->
+<!--                android:id="@+id/quickInfoCardsGrid"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="330dp"-->
+<!--                android:columnCount="2"-->
+<!--                android:rowCount="2"-->
+<!--                android:layout_marginStart="24dp"-->
+<!--                android:layout_marginEnd="24dp"-->
+<!--                android:layout_marginTop="32dp"-->
+<!--                app:layout_constraintStart_toStartOf="parent"-->
+<!--                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                app:layout_constraintTop_toBottomOf="@id/incomeCardView">-->
+
+<!--                <androidx.cardview.widget.CardView-->
+<!--                    android:layout_width="163dp"-->
+<!--                    android:layout_height="150dp"-->
+<!--                    app:cardCornerRadius="12dp"-->
+<!--                    android:layout_margin="1dp"-->
+<!--                    app:cardElevation="0dp"-->
+<!--                    android:backgroundTint="#E6ECF6">-->
+
+<!--                    <LinearLayout-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="match_parent"-->
+<!--                        android:orientation="vertical"-->
+<!--                        android:gravity="start"-->
+<!--                        android:paddingTop="20dp"-->
+<!--                        android:paddingRight="24dp"-->
+<!--                        android:paddingLeft="24dp"-->
+<!--                        android:paddingBottom="22dp">-->
+
+<!--                        <ImageView-->
+<!--                            android:layout_width="36dp"-->
+<!--                            android:layout_height="36dp"-->
+<!--                            android:src="@drawable/ic_closebucket"-->
+<!--                            android:padding="8dp"-->
+<!--                            android:background="@drawable/bg_icon_gridview_card" />-->
+
+<!--                        <TextView-->
+<!--                            android:layout_width="wrap_content"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:text="@string/inventory"-->
+<!--                            android:textAllCaps="true"-->
+<!--                            android:layout_marginTop="20dp"-->
+<!--                            android:textColor="@color/textPrimary"-->
+<!--                            android:textSize="12sp"-->
+<!--                            android:textStyle="bold" />-->
+
+<!--                        <LinearLayout-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:layout_marginTop="4dp"-->
+<!--                            android:orientation="horizontal"-->
+<!--                            android:gravity="start">-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/inventoryCount"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:text="1234"-->
+<!--                                android:paddingEnd="5dp"-->
+<!--                                android:textColor="@color/green"-->
+<!--                                android:textSize="24sp"-->
+<!--                                android:textStyle="bold"-->
+<!--                                android:fontFamily="@font/manrope_bold" />-->
+
+<!--                            <TextView-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:text="units"-->
+<!--                                android:textSize="14dp"-->
+<!--                                android:fontFamily="@font/manrope_regular" />-->
+<!--                        </LinearLayout>-->
+<!--                    </LinearLayout>-->
+<!--                </androidx.cardview.widget.CardView>-->
+
+<!--                <androidx.cardview.widget.CardView-->
+<!--                    android:layout_width="163dp"-->
+<!--                    android:layout_height="150dp"-->
+<!--                    app:cardCornerRadius="12dp"-->
+<!--                    android:layout_gravity="end"-->
+<!--                    app:cardElevation="0dp"-->
+<!--                    android:layout_marginStart="30dp"-->
+<!--                    android:backgroundTint="#E6ECF6">-->
+
+<!--                    <LinearLayout-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="match_parent"-->
+<!--                        android:orientation="vertical"-->
+<!--                        android:gravity="start"-->
+<!--                        android:paddingTop="20dp"-->
+<!--                        android:paddingRight="24dp"-->
+<!--                        android:paddingLeft="24dp"-->
+<!--                        android:paddingBottom="22dp">-->
+
+<!--                        <ImageView-->
+<!--                            android:layout_width="36dp"-->
+<!--                            android:layout_height="36dp"-->
+<!--                            android:src="@drawable/ic_time_stamp"-->
+<!--                            android:padding="8dp"-->
+<!--                            android:background="@drawable/bg_icon_gridview_card" />-->
+
+<!--                        <TextView-->
+<!--                            android:layout_width="wrap_content"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:text="Pending"-->
+<!--                            android:textAllCaps="true"-->
+<!--                            android:layout_marginTop="20dp"-->
+<!--                            android:textColor="@color/textPrimary"-->
+<!--                            android:textSize="12sp"-->
+<!--                            android:textStyle="bold" />-->
+
+<!--                        <LinearLayout-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:layout_marginTop="4dp"-->
+<!--                            android:orientation="horizontal"-->
+<!--                            android:gravity="start">-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/pendingCount"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:text="1234"-->
+<!--                                android:paddingEnd="5dp"-->
+<!--                                android:textColor="@color/primary"-->
+<!--                                android:textSize="24sp"-->
+<!--                                android:textStyle="bold"-->
+<!--                                android:fontFamily="@font/manrope_bold" />-->
+
+<!--                            <TextView-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:text="orders"-->
+<!--                                android:textSize="14dp"-->
+<!--                                android:fontFamily="@font/manrope_regular" />-->
+<!--                        </LinearLayout>-->
+<!--                    </LinearLayout>-->
+<!--                </androidx.cardview.widget.CardView>-->
+
+<!--                <androidx.cardview.widget.CardView-->
+<!--                    android:layout_width="163dp"-->
+<!--                    android:layout_height="150dp"-->
+<!--                    app:cardCornerRadius="12dp"-->
+<!--                    android:layout_gravity="start|bottom"-->
+<!--                    app:cardElevation="0dp"-->
+<!--                    android:backgroundTint="#E6ECF6">-->
+
+<!--                    <LinearLayout-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="match_parent"-->
+<!--                        android:orientation="vertical"-->
+<!--                        android:gravity="start"-->
+<!--                        android:paddingTop="20dp"-->
+<!--                        android:paddingRight="24dp"-->
+<!--                        android:paddingLeft="24dp"-->
+<!--                        android:paddingBottom="22dp">-->
+
+<!--                        <ImageView-->
+<!--                            android:layout_width="36dp"-->
+<!--                            android:layout_height="36dp"-->
+<!--                            android:src="@drawable/ic_bill_print"-->
+<!--                            android:padding="8dp"-->
+<!--                            android:background="@drawable/bg_icon_gridview_card" />-->
+
+<!--                        <TextView-->
+<!--                            android:layout_width="wrap_content"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:text="Invoices"-->
+<!--                            android:textAllCaps="true"-->
+<!--                            android:layout_marginTop="20dp"-->
+<!--                            android:textColor="@color/textPrimary"-->
+<!--                            android:textSize="12sp"-->
+<!--                            android:textStyle="bold" />-->
+
+<!--                        <LinearLayout-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:layout_marginTop="4dp"-->
+<!--                            android:orientation="horizontal"-->
+<!--                            android:gravity="start">-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/invoiceCount"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:text="1234"-->
+<!--                                android:paddingEnd="5dp"-->
+<!--                                android:textColor="@color/primary"-->
+<!--                                android:textSize="24sp"-->
+<!--                                android:textStyle="bold"-->
+<!--                                android:fontFamily="@font/manrope_bold" />-->
+
+<!--                            <TextView-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:text="due"-->
+<!--                                android:textSize="14dp"-->
+<!--                                android:fontFamily="@font/manrope_regular" />-->
+<!--                        </LinearLayout>-->
+<!--                    </LinearLayout>-->
+<!--                </androidx.cardview.widget.CardView>-->
+
+<!--                <androidx.cardview.widget.CardView-->
+<!--                    android:layout_width="163dp"-->
+<!--                    android:layout_height="150dp"-->
+<!--                    app:cardCornerRadius="12dp"-->
+<!--                    android:layout_margin="1dp"-->
+<!--                    app:cardElevation="0dp"-->
+<!--                    android:backgroundTint="#E6ECF6"-->
+<!--                    android:layout_gravity="bottom|end">-->
+
+<!--                    <LinearLayout-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="match_parent"-->
+<!--                        android:orientation="vertical"-->
+<!--                        android:gravity="start"-->
+<!--                        android:paddingTop="20dp"-->
+<!--                        android:paddingRight="24dp"-->
+<!--                        android:paddingLeft="24dp"-->
+<!--                        android:paddingBottom="22dp">-->
+
+<!--                        <ImageView-->
+<!--                            android:layout_width="36dp"-->
+<!--                            android:layout_height="36dp"-->
+<!--                            android:src="@drawable/ic_waller_one"-->
+<!--                            android:padding="8dp"-->
+<!--                            android:background="@drawable/bg_icon_gridview_card" />-->
+
+<!--                        <TextView-->
+<!--                            android:layout_width="wrap_content"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:text="Low Stock"-->
+<!--                            android:textAllCaps="true"-->
+<!--                            android:layout_marginTop="20dp"-->
+<!--                            android:textColor="@color/textPrimary"-->
+<!--                            android:textSize="12sp"-->
+<!--                            android:textStyle="bold" />-->
+
+<!--                        <LinearLayout-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:layout_marginTop="4dp"-->
+<!--                            android:orientation="horizontal"-->
+<!--                            android:gravity="start">-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/lowStockCount"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:text="150"-->
+<!--                                android:paddingEnd="5dp"-->
+<!--                                android:textColor="@color/red"-->
+<!--                                android:textSize="24sp"-->
+<!--                                android:textStyle="bold"-->
+<!--                                android:fontFamily="@font/manrope_bold" />-->
+<!--                        </LinearLayout>-->
+<!--                    </LinearLayout>-->
+<!--                </androidx.cardview.widget.CardView>-->
+
+
+<!--            </GridLayout>-->
+
+
+            <androidx.constraintlayout.widget.ConstraintLayout
                 android:id="@+id/quickInfoCardsGrid"
-                android:layout_width="match_parent"
-                android:layout_height="330dp"
-                android:columnCount="2"
-                android:rowCount="2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
                 android:layout_marginStart="24dp"
                 android:layout_marginEnd="24dp"
-                android:layout_marginTop="32dp"
+                android:layout_marginTop="24dp"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/incomeCardView">
 
+                <!-- First card -->
                 <androidx.cardview.widget.CardView
-                    android:layout_width="163dp"
+                    android:id="@+id/inventoryCard"
+                    android:layout_width="0dp"
                     android:layout_height="150dp"
+                    android:layout_marginEnd="8dp"
                     app:cardCornerRadius="12dp"
-                    android:layout_margin="1dp"
                     app:cardElevation="0dp"
-                    android:backgroundTint="#E6ECF6">
+                    app:cardBackgroundColor="#E6ECF6"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/pendingCard"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintHorizontal_weight="1">
 
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="match_parent"
-                        android:orientation="vertical"
-                        android:gravity="start"
-                        android:paddingTop="20dp"
-                        android:paddingRight="24dp"
-                        android:paddingLeft="24dp"
-                        android:paddingBottom="22dp">
+                    <include layout="@layout/item_quick_info_inventory" />
 
-                        <ImageView
-                            android:layout_width="36dp"
-                            android:layout_height="36dp"
-                            android:src="@drawable/ic_closebucket"
-                            android:padding="8dp"
-                            android:background="@drawable/bg_icon_gridview_card" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/inventory"
-                            android:textAllCaps="true"
-                            android:layout_marginTop="20dp"
-                            android:textColor="@color/textPrimary"
-                            android:textSize="12sp"
-                            android:textStyle="bold" />
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="4dp"
-                            android:orientation="horizontal"
-                            android:gravity="start">
-
-                            <TextView
-                                android:id="@+id/inventoryCount"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="1234"
-                                android:paddingEnd="5dp"
-                                android:textColor="@color/green"
-                                android:textSize="24sp"
-                                android:textStyle="bold"
-                                android:fontFamily="@font/manrope_bold" />
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="units"
-                                android:textSize="14dp"
-                                android:fontFamily="@font/manrope_regular" />
-                        </LinearLayout>
-                    </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
+                <!-- Second card -->
                 <androidx.cardview.widget.CardView
-                    android:layout_width="163dp"
+                    android:id="@+id/pendingCard"
+                    android:layout_width="0dp"
                     android:layout_height="150dp"
+                    android:layout_marginStart="8dp"
                     app:cardCornerRadius="12dp"
-                    android:layout_gravity="end"
                     app:cardElevation="0dp"
-                    android:backgroundTint="#E6ECF6">
+                    app:cardBackgroundColor="#E6ECF6"
+                    app:layout_constraintStart_toEndOf="@id/inventoryCard"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintHorizontal_weight="1">
 
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="match_parent"
-                        android:orientation="vertical"
-                        android:gravity="start"
-                        android:paddingTop="20dp"
-                        android:paddingRight="24dp"
-                        android:paddingLeft="24dp"
-                        android:paddingBottom="22dp">
+                    <include layout="@layout/item_quick_info_pending" />
 
-                        <ImageView
-                            android:layout_width="36dp"
-                            android:layout_height="36dp"
-                            android:src="@drawable/ic_time_stamp"
-                            android:padding="8dp"
-                            android:background="@drawable/bg_icon_gridview_card" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="Pending"
-                            android:textAllCaps="true"
-                            android:layout_marginTop="20dp"
-                            android:textColor="@color/textPrimary"
-                            android:textSize="12sp"
-                            android:textStyle="bold" />
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="4dp"
-                            android:orientation="horizontal"
-                            android:gravity="start">
-
-                            <TextView
-                                android:id="@+id/pendingCount"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="1234"
-                                android:paddingEnd="5dp"
-                                android:textColor="@color/primary"
-                                android:textSize="24sp"
-                                android:textStyle="bold"
-                                android:fontFamily="@font/manrope_bold" />
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="orders"
-                                android:textSize="14dp"
-                                android:fontFamily="@font/manrope_regular" />
-                        </LinearLayout>
-                    </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
+                <!-- Third card -->
                 <androidx.cardview.widget.CardView
-                    android:layout_width="163dp"
+                    android:id="@+id/invoiceCard"
+                    android:layout_width="0dp"
                     android:layout_height="150dp"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginEnd="8dp"
                     app:cardCornerRadius="12dp"
-                    android:layout_gravity="start|bottom"
                     app:cardElevation="0dp"
-                    android:backgroundTint="#E6ECF6">
+                    app:cardBackgroundColor="#E6ECF6"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/lowStockCard"
+                    app:layout_constraintTop_toBottomOf="@id/inventoryCard"
+                    app:layout_constraintHorizontal_weight="1">
 
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="match_parent"
-                        android:orientation="vertical"
-                        android:gravity="start"
-                        android:paddingTop="20dp"
-                        android:paddingRight="24dp"
-                        android:paddingLeft="24dp"
-                        android:paddingBottom="22dp">
+                    <include layout="@layout/item_quick_info_invoice" />
 
-                        <ImageView
-                            android:layout_width="36dp"
-                            android:layout_height="36dp"
-                            android:src="@drawable/ic_bill_print"
-                            android:padding="8dp"
-                            android:background="@drawable/bg_icon_gridview_card" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="Invoices"
-                            android:textAllCaps="true"
-                            android:layout_marginTop="20dp"
-                            android:textColor="@color/textPrimary"
-                            android:textSize="12sp"
-                            android:textStyle="bold" />
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="4dp"
-                            android:orientation="horizontal"
-                            android:gravity="start">
-
-                            <TextView
-                                android:id="@+id/invoiceCount"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="1234"
-                                android:paddingEnd="5dp"
-                                android:textColor="@color/primary"
-                                android:textSize="24sp"
-                                android:textStyle="bold"
-                                android:fontFamily="@font/manrope_bold" />
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="due"
-                                android:textSize="14dp"
-                                android:fontFamily="@font/manrope_regular" />
-                        </LinearLayout>
-                    </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
+                <!-- Fourth card -->
                 <androidx.cardview.widget.CardView
-                    android:layout_width="163dp"
+                    android:id="@+id/lowStockCard"
+                    android:layout_width="0dp"
                     android:layout_height="150dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginTop="16dp"
                     app:cardCornerRadius="12dp"
-                    android:layout_margin="1dp"
                     app:cardElevation="0dp"
-                    android:backgroundTint="#E6ECF6"
-                    android:layout_gravity="bottom|end">
+                    app:cardBackgroundColor="#E6ECF6"
+                    app:layout_constraintStart_toEndOf="@id/invoiceCard"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/pendingCard"
+                    app:layout_constraintHorizontal_weight="1">
 
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="match_parent"
-                        android:orientation="vertical"
-                        android:gravity="start"
-                        android:paddingTop="20dp"
-                        android:paddingRight="24dp"
-                        android:paddingLeft="24dp"
-                        android:paddingBottom="22dp">
+                    <include layout="@layout/item_quick_info_low_stock" />
 
-                        <ImageView
-                            android:layout_width="36dp"
-                            android:layout_height="36dp"
-                            android:src="@drawable/ic_waller_one"
-                            android:padding="8dp"
-                            android:background="@drawable/bg_icon_gridview_card" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="Low Stock"
-                            android:textAllCaps="true"
-                            android:layout_marginTop="20dp"
-                            android:textColor="@color/textPrimary"
-                            android:textSize="12sp"
-                            android:textStyle="bold" />
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="4dp"
-                            android:orientation="horizontal"
-                            android:gravity="start">
-
-                            <TextView
-                                android:id="@+id/lowStockCount"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="150"
-                                android:paddingEnd="5dp"
-                                android:textColor="@color/red"
-                                android:textSize="24sp"
-                                android:textStyle="bold"
-                                android:fontFamily="@font/manrope_bold" />
-                        </LinearLayout>
-                    </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
+            </androidx.constraintlayout.widget.ConstraintLayout>
 
-            </GridLayout>
 
             <LinearLayout
                 android:id="@+id/Orders_listTAG"
